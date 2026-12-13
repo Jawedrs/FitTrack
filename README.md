@@ -5,6 +5,10 @@ Built with **React Native (Expo) + TypeScript**, **Zustand**, **TanStack React Q
 
 Features: animated progress rings, swipe-to-delete workouts, animated bar charts, streaks (current and best), dark mode (system, light or dark), and offline-first local storage. No account or server needed.
 
+## Screenshots
+
+_Add screenshots to `docs/screenshots/` and link them here._
+
 ---
 
 ## Run it
@@ -93,14 +97,10 @@ Current streak = consecutive days with a workout counting back from today; if to
 
 ---
 
-## Interview cheat sheet
+## Roadmap
 
-**Why Zustand and React Query together?** Different jobs: Zustand for client state the user owns, React Query for async data with caching and refetching. Mixing both into one store means re-implementing caching by hand.
-
-**Why Reanimated instead of the Animated API?** Animations and gestures run on the UI thread as worklets, so they stay smooth even if JavaScript is busy rendering.
-
-**How do you test animations?** I test behaviour, not frames: logic lives in pure functions with unit tests, components are tested through what the user sees, and Reanimated's Jest mock runs animations synchronously.
-
-**How would you add a backend?** Keep Zustand as the local source of truth and add a sync queue: write locally first, push changes with React Query mutations when online, and resolve conflicts by `updatedAt`.
-
-**What would you improve?** Health Connect / HealthKit integration for step history on Android, reminders with local notifications, E2E tests with Maestro, and accessibility labels on every chart bar.
+- Health Connect / HealthKit integration for step history on Android
+- Reminder notifications
+- Optional cloud sync with offline queue
+- End-to-end tests with Maestro
+- Accessibility labels on every chart bar
